@@ -312,7 +312,7 @@ Los Angeles.
 each with the words that choose it. The display checks an event's title
 against the rules from top to bottom and uses the first match, matching whole
 words and ignoring case. More specific rules come first, so "Eye doctor" gets
-glasses rather than a stethoscope, and "Pickup for Doctor" gets the
+glasses rather than a stethoscope, and "Ride to the doctor" gets the
 stethoscope rather than the car.
 
 - **To add a word** to an existing picture, add it to that rule's list.

@@ -6,7 +6,7 @@ describe('iconForTitle', () => {
   it.each([
     ['Doctor: Dr. Smith', 'stethoscope'],
     ['Dr. Patel', 'stethoscope'],
-    ['Pickup for Doctor', 'stethoscope'],
+    ['Ride to the doctor', 'stethoscope'],
     ['Eye doctor', 'glasses'],
     ['Dentist appointment', 'toothbrush'],
     ['Hair appointment', 'scissors'],
@@ -23,7 +23,7 @@ describe('iconForTitle', () => {
     ['Drive to church', 'church'],
     ['Grocery shopping', 'shopping-cart'],
     ['Alice visits', 'users'],
-    ['Test: Circle of Friends', 'users'],
+    ['Friends coming over', 'users'],
     ['Trash day', 'trash-2'],
     ['Evening news', 'tv'],
     ['Take the dog to the vet', 'paw-print'],

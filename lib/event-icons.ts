@@ -3,7 +3,7 @@
 //
 // Rules are checked from top to bottom and the first match wins, so more
 // specific rules come first: "Eye doctor" is glasses, not a stethoscope, and
-// "Pickup for doctor" is the doctor, not the car.
+// "Ride to the doctor" is the doctor, not the car.
 //
 // To add a word, add it to a rule's list (lowercase; several words are fine,
 // such as "pick up"). To add a new picture, also add its Lucide name to ICONS
